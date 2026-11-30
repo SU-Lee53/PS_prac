@@ -1,0 +1,30 @@
+# CLion local project settings
+/.idea/
+
+# CMake build directories and generated files
+/cmake-build-*/
+/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled objects, executables, and debug symbols
+*.o
+*.obj
+*.out
+*.exe
+*.dSYM/
+/CPP
+/CPP.exe
+
+# macOS and editor temporary files
+.DS_Store
+._*
+*.swp
+*.swo
+*~
